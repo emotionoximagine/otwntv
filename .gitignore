@@ -1,0 +1,18 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Reference repositories (cloned locally for analysis)
+_refs/
+
+# Local live test bot
+testbot/
+
+# Binaries, test artifacts, and IDE/OS files
+bin/
+dist/
+.agents/
+AGENTS.md
+internal/mcp/
+*.test
+*.out
+coverage.txt
+.env
+.DS_Store
